@@ -8,16 +8,18 @@ import CapitalJournal from "@/components/CapitalJournal";
 import { Wallet, CreditCard, Target, BookOpen, TrendingUp, Activity } from "lucide-react";
 import CompoundInterestView from "@/components/CompoundInterestView";
 import FuturesCalculator from "@/components/FuturesCalculator";
+import ThemeToggle from "@/components/ThemeToggle";
 
 export default function Home() {
   const [activeTab, setActiveTab] = useState<"asset" | "debt" | "goal" | "capital" | "compound" | "futures">("asset");
 
   return (
-    <div className="min-h-screen bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-50/70 via-slate-50 to-blue-50/70 text-slate-800">
+    <div className="app-shell min-h-screen bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-50/70 via-slate-50 to-blue-50/70 text-slate-800">
       {/* Global Top Navigation */}
-      <div className="bg-white/80 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 shadow-sm">
-        <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-center sm:justify-start overflow-x-auto no-scrollbar">
-          <div className="flex space-x-2">
+      <div className="app-top-nav bg-white/80 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center gap-3">
+          <div className="no-scrollbar min-w-0 flex-1 overflow-x-auto overflow-y-hidden">
+            <div className="flex w-max space-x-2">
             <button
               onClick={() => setActiveTab("asset")}
               className={`px-4 py-2 rounded-xl flex items-center gap-2 font-medium transition-all duration-200 ${
@@ -84,7 +86,9 @@ export default function Home() {
               <Activity className="w-5 h-5" />
               <span>Futures</span>
             </button>
+            </div>
           </div>
+          <ThemeToggle />
         </div>
       </div>
 
