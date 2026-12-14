@@ -36,6 +36,7 @@ import HistoryView from "@/components/HistoryView";
 import AnalysisView from "@/components/AnalysisView";
 import ScenarioView from "@/components/ScenarioView";
 import TransactionView from "@/components/TransactionView";
+import KVaultLogo from "@/components/KVaultLogo";
 
 export default function AssetManagementApp() {
   const [assets, setAssets] = useState<Asset[]>([]);
@@ -200,10 +201,7 @@ export default function AssetManagementApp() {
         <div className="bg-white/80 backdrop-blur-md rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] p-6 border border-slate-200/50">
           <div className="flex items-center justify-between mb-6">
             <div>
-              <h1 className="text-3xl font-bold text-gray-800 flex items-center gap-2">
-                <Wallet className="w-8 h-8 text-indigo-600" />
-                KVault
-              </h1>
+              <KVaultLogo size={42} showWordmark className="text-3xl" />
               <p className="text-gray-500 mt-1">
                 Theo dõi và quản lý tài sản của bạn một cách hiệu quả
               </p>

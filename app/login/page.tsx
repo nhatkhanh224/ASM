@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Wallet, Mail, Lock, User, Eye, EyeOff, ArrowRight } from "lucide-react";
+import { Mail, Lock, User, Eye, EyeOff, ArrowRight } from "lucide-react";
 import ThemeToggle from "@/components/ThemeToggle";
+import KVaultLogo from "@/components/KVaultLogo";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -56,10 +57,7 @@ export default function LoginPage() {
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-indigo-600 rounded-2xl shadow-lg mb-4">
-            <Wallet className="w-8 h-8 text-white" />
-          </div>
-          <h1 className="text-3xl font-bold text-gray-800">KVault</h1>
+          <KVaultLogo size={68} showWordmark className="mb-3 flex-col gap-2 text-3xl" />
           <p className="text-gray-500 mt-1">Quản lý tài sản cá nhân</p>
         </div>
 
